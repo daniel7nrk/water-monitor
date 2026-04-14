@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Community Water Source Monitor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <h1>Community Water Source Monitor</h1>
+      <p class="subtitle">
+        Check which water sources are working, broken, or seasonal. Community members can report the latest status,
+        and the data is saved in a JSON file on the server.
+      </p>
+    </section>
+
+    <div class="toolbar">
+      <div class="summary" id="summaryBar">Loading summary...</div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="working">Working only</button>
+        <button class="filter-btn" data-filter="needs-repair">Needs repair</button>
+      </div>
+    </div>
+
+    <div id="messageBox" class="message hidden"></div>
+    <div id="sourceGrid" class="grid"></div>
+
+    <footer>
+      Data is stored in <code>sources.json</code> through the server, so updates remain saved after refresh.
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
